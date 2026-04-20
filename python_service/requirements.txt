@@ -1,0 +1,30 @@
+# ── Web Framework ──────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# ── Base de datos ──────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.30
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+alembic==1.13.1
+pgvector==0.2.5
+
+# ── Configuración ──────────────────────────────────────────
+pydantic==2.7.1
+pydantic-settings==2.2.1
+
+# ── RAG (habilitado en Fase 4) ─────────────────────────────
+openai==1.30.1
+sentence-transformers==3.0.1
+
+# ── YOLO / Vision (habilitado en Fase 3) ───────────────────
+# ultralytics==8.2.18   # descomentar en Fase 3
+# opencv-python-headless==4.9.0.80
+
+# ── PDF ────────────────────────────────────────────────────
+weasyprint==62.1
+
+# ── Utilidades ─────────────────────────────────────────────
+httpx==0.27.0
+numpy==1.26.4

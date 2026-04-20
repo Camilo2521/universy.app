@@ -1,0 +1,22 @@
+{
+  "appId": "com.extremo.tracker",
+  "appName": "FitTracker",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#1A1A18",
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "Camera": {},
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "launchAutoHide": true,
+      "backgroundColor": "#1A1A18",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "Dark",
+      "backgroundColor": "#1A1A18"
+    }
+  }
+}

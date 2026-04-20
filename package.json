@@ -1,0 +1,15 @@
+{
+  "name": "fittracker",
+  "version": "1.0.0",
+  "description": "FitTracker - Monorepo (frontend + backend + database)",
+  "private": true,
+  "scripts": {
+    "install:all": "cd frontend && npm install && cd ../backend && npm install",
+    "backend:dev": "cd backend && npm run dev",
+    "backend:start": "cd backend && npm start",
+    "backend:migrate": "cd backend && npm run migrate",
+    "frontend:build": "cd frontend && node scripts/build.js",
+    "frontend:sync": "cd frontend && npx cap sync android",
+    "build:apk": "cd frontend && npm run build:android"
+  }
+}
