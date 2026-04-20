@@ -19,3 +19,7 @@ database/*.db-wal
 
 # iOS (not used but prevent accidental tracking)
 ios/
+
+# Python cache files
+__pycache__/
+*.pyc
